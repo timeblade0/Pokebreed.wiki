@@ -1,1 +1,1 @@
-Welcome to the pokebreed_ultimate wiki!
+Welcome to the Pokebreed Ultimate wiki!
