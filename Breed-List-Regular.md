@@ -1,3 +1,4 @@
+//Crossbreeds - Gender
 squirtleM,charmanderF,torkoal_egg,"Fire + Turtle = Torkoal"
 squirtleF,charmanderM,torkoal_egg,"Fire + Turtle = Torkoal"
 eeveeF,charmanderM,vulpix_egg,"Fire + Fox = Vulpix"
