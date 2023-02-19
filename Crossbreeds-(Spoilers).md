@@ -1,6 +1,5 @@
-# Crossbreeds
-squirtleM,charmanderF,torkoal_egg,"Fire + Turtle = Torkoal"  
-squirtleF,charmanderM,torkoal_egg,"Fire + Turtle = Torkoal"  
+Torkoal = squirtle + charmander
+
 eeveeF,charmanderM,vulpix_egg,"Fire + Fox = Vulpix"  
 eeveeM,charmanderF,vulpix_egg,"Fire + Fox = Vulpix"  
 squirtleM,torkoalF,gastly_baby,"Fire + Water = Steam = Gastly"  
