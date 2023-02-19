@@ -1,5 +1,6 @@
 Torkoal = squirtle + charmander
 
+#This is still the raw data from the GM scripts. Need to make this more readable.
 eeveeF,charmanderM,vulpix_egg,"Fire + Fox = Vulpix"  
 eeveeM,charmanderF,vulpix_egg,"Fire + Fox = Vulpix"  
 squirtleM,torkoalF,gastly_baby,"Fire + Water = Steam = Gastly"  
