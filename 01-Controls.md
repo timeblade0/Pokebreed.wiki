@@ -10,4 +10,4 @@
 `Mouse Wheel Click` = activate skills 
 
 # Mouse Over Controls:  
-`space` = duplicate grabbed item
+`Space Bar` = duplicate grabbed item
